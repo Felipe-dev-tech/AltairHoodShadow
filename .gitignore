@@ -1,0 +1,36 @@
+# Compilacao / build output (o .asi vai como Release, nao no repositorio)
+bin/
+build/
+*.asi
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.idb
+
+# Logs, hashes e dumps gerados pelos scripts ou pelo jogo
+logs/
+hashes/
+*.log
+*.dmp
+
+# NADA do jogo: capturas do apitrace, texturas, shaders, arquivos da Ubisoft
+*.trace
+*.forge
+*.dds
+*.tga
+*.fx
+*.cso
+*.bin
+shaderbin/
+snap/
+traces/
+
+# Python / editor / sistema
+__pycache__/
+*.pyc
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
